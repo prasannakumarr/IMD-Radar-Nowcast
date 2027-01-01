@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - id: setup
-        uses: haskell-actions/setup@0f8e8c99d88aeb3fbfd523f1ef2c6f762d10d64d # v2
+        uses: haskell-actions/setup@9f3ac506801e8cf9661c4418b85eac599d33e426 # v2
         with:
           ghc-version: ${{ matrix.ghc }}
           cabal-version: ${{ matrix.cabal }}
@@ -68,7 +68,7 @@ jobs:
           fail-on: warning
 
       - name: Check formatting
-        uses: haskell-actions/run-fourmolu@1b9df64b784203126500372730b9725c97e4040b # v13
+        uses: haskell-actions/run-fourmolu@555a08e20ae4278c5200cc377cedf73fa4699e1b # v14
         with:
           pattern: |
             src/**/*.hs
